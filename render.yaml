@@ -1,0 +1,27 @@
+services:
+  - type: worker
+    name: rikipulse-AI
+    env: python
+    plan: free
+    region: frankfurt
+    startCommand: python -u app.py
+    autoDeploy: true
+    envVars:
+      - key: BOT_TOKEN
+        value: 8237742292:AAGkMY4RxI76PgAdGdykgzwJBbEtqqoSIw0
+      - key: CHAT_ID
+        value: "6836168649"
+      - key: MODE
+        value: RELAXED
+      - key: POLL_INTERVAL
+        value: "60"
+      - key: DEX_QUERY
+        value: solana
+      - key: RELAX_MIN_VOL
+        value: "2000"
+      - key: RELAX_MIN_BUYS
+        value: "10"
+      - key: STRICT_MIN_VOL
+        value: "15000"
+      - key: STRICT_MIN_BUYS
+        value: "40"

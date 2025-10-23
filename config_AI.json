@@ -1,0 +1,10 @@
+{
+  "relaxed": {
+    "min_vol": 2000,
+    "min_buys": 10
+  },
+  "strict": {
+    "min_vol": 15000,
+    "min_buys": 40
+  }
+}
